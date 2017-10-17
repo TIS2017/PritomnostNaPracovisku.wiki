@@ -2,7 +2,7 @@
 
 Zapisuje: Andrej Jursa
 
-Pritomni: Roman, Marek
+Pritomni: Roman William Kuruc, Marek KrafčíK
 
 Co sa dialo tento tyzden:
 
