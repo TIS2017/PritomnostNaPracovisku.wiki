@@ -1,3 +1,20 @@
+## Zapisnica 20.10.2017
+
+Zapisuje: Andrej Jursa
+
+Pritomni: vsetci
+
+Co sa dialo tento tyzden:
+
+- uz sa podarilo stretnut so vsetkymi zadavatelmi
+- Slobodova slubila dodat blank dokumenty
+- zacali pisat katalog (este nemaju issue)
+
+Co robit do dalsieho tyzdna:
+
+- pracovat na katalogu poziadaviek
+- pozret kod povodnej aplikacie
+
 ## Zapisnica 13.10.2017
 
 Zapisuje: Andrej Jursa
