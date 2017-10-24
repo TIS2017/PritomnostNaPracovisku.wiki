@@ -1,3 +1,14 @@
+## Zapisnica 24.10.2017
+
+Zapisuje: Marek Krafčík
+
+Prítomni: všetci
+
+- na Git bol zavesený predbežný katalóg požiadaviek, ktorý som ale zavesil ja, kvôli problémom s Oliverovim PC
+- dohodlo sa že sa to ešte prekonzultuje medzi nami na vzájom.
+- taktiež sa dohodlo, že sa tam zavesí priečinok s názvom "Templates" ---> kde sa budú nachádzať blank dokumenty
+
+
 ## Zapisnica 20.10.2017
 
 Zapisuje: Andrej Jursa
