@@ -4,5 +4,5 @@
 * automatizácia systému zadávania neprítomností
 * úprava grafiky stránky
 * kalendár picker
-* ďalšie požiadavky ešte dohodneme
+* ďalšie požiadavky ešte dohodneme alebo doplníme aj do RAW verzie ako aj do final .pdf
 # Reálný katalóg požiadaviek bude sprístupnený v Documents vo formáte .pdf
