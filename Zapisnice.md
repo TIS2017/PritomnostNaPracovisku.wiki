@@ -1,3 +1,17 @@
+## Zapisnica 24.11.2017
+
+Zapisuje: Andrej Jursa
+
+Pritomni: vsetci
+
+Riesili sme:
+
+- katalog poziadaviek
+
+Co do buducna:
+
+- v pripade pripomienok ku katalogu dopracovat, pracovat aj na navrhu systemu sucasne
+
 ## Zapisnica 24.10.2017
 
 Zapisuje: Marek Krafčík
