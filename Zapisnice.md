@@ -1,3 +1,19 @@
+## Zapisnica 01.12.2017
+
+Zapisuje: Andrej Jursa
+
+Pritomni: vsetci okrem Romana
+
+Riesili sme:
+
+- dokoncenie katalogu poziadaviek
+- katalog je treba poslat zadavatelom
+
+Co dalej:
+
+- zacat riesit navrh, urgentne
+- mozno uz zacat programovat aplikaciu
+
 ## Zapisnica 24.11.2017
 
 Zapisuje: Andrej Jursa
