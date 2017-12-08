@@ -1,3 +1,21 @@
+## Zapisnica 08.12.2017
+
+Zapisuje: Andrej Jursa
+
+Pritomni: Patrik, Oliver
+
+Riesili sme:
+
+- katalog poziadaviek
+- navrh appky
+- testovacie scenare (ako ich pisat)
+
+Do dalsieho tyzdna:
+
+- dokoncit katalog ku spokojnosti vsetkych
+- pokusit sa finisovat navrh
+- zacat robit testovacie scenare
+
 ## Zapisnica 01.12.2017
 
 Zapisuje: Andrej Jursa
