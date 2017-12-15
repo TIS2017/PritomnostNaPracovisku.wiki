@@ -16,7 +16,19 @@ Riesili sme:
   - upravit relacny diagram ---> pridat do holiday_budget id      
 
 Do buduceho tyzdna:
-
+- navrh upravit formatovanie
+  - opravit nazvy: Ajax --> AJAX, PHP ---> PHP7,
+  - vytvorit wireframe, nie screenshoty
+  - technologie pre tvorbu systemu, vyhodit veci, ktore sa netykaju kodu, nechat PHP 7,HTML 5,CSS 3, jQuery
+  - pridat dekompoziciu aplikacie - triedy, ako triedy budu medzi sebou komunikovat, vztahy medzi nimi
+  - vyhodit vyvojove postredie, vyhodit technologie pre pracu so systemom
+  - upravit sekvencny diagram, 
+  - upravit triedny diagram - vymazat var, + - public, - -private ! - protected
+  - upravit relacny diagram ---> pridat do holiday_budget id
+Testovacie scenare
+- doplnit katalogove cislo poziadaviek k testovacim scenarom 
+Testovacie scenare
+- doplnit katalogove cislo poziadaviek k testovacim scenarom       
 
 
 
